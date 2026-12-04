@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-04 (acknowledgement)
+
+- Qwen4 study: references and acknowledgements added to the paper -
+  @nwada1994's published GTX 1080 Ti measurements (Niko1221/Strata
+  issues #6585 and #6769), this study's one outside cross-check,
+  credited with thanks, at the lab director's direction.
+
+
 ## 2026-12-04 (restructure)
 
 - The Qwen4 paper gets its own folder under a proper name —

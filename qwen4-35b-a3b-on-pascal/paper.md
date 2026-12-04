@@ -216,3 +216,18 @@ Setup verifications owed before the runs: that opencode passes
 `chat_template_kwargs` (the effort dial) through to llama.cpp, and
 that MTP engages on this build for this architecture. Either failing
 is a result, and will be reported as one.
+
+
+## References and acknowledgements
+
+- **@nwada1994** - the only other published GTX 1080 Ti measurements
+  we know of: Gyro-M at 262,144 context on a single GTX 1080 Ti in
+  Strata's low-RAM mode (prose 14.1, code 16.0 tok/s, needle
+  correct), reported in Niko1221/Strata issues
+  [#6585](https://github.com/Niko1221/Strata/issues/6585) and
+  [#6769](https://github.com/Niko1221/Strata/issues/6769). Their
+  numbers were this study's one outside cross-check, and our warm
+  decode (~14 tok/s, Part I) landed on theirs - two engines, two
+  machines, one Pascal rate. Thank you for publishing careful
+  measurements on this hardware; this paper exists in that same
+  spirit.
