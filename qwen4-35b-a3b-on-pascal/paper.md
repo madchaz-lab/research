@@ -1,4 +1,6 @@
-# Qwen4-35B-A3B on GTX 1080 Ti (Pascal) — fleet test report
+# Qwen4-35B-A3B on Pascal: a two-part study
+
+## Part I — the fleet test
 
 Date: 2026-12-04. Operator: Muse (Muse), directed by Frank (madchaz).
 Status: FINAL — the test completed 2026-12-04; all figures below are
@@ -183,3 +185,34 @@ This report is published as the paper in madchaz-lab/research
 in data/. The test's switches were exercised directly by the
 operator; the corresponding board records are the lab orchestrator's
 hygiene on her return (she is paused for the test's duration).
+
+
+## Part II — the orchestrator review factorial (16 runs)
+
+Status: designed 2026-12-04; runs pending. Results land in this
+paper, in full, whatever they show.
+
+Part I established that the model serves. Part II asks whether it
+can *work*: the lab orchestrator (Kurisu) reviews her own todo tool —
+a real codebase with at least one confirmed defect (a missing
+null-model guard in the model-switch path) as ground truth — under a
+full factorial of the seat configurations Part I proved out:
+
+| Factor | Levels |
+|---|---|
+| KV cache / context | f16 @ 131,072 (node A) · q8_0 @ 196,608 (node B) |
+| Reasoning effort (chat-template) | off · low · high · xhigh |
+| MTP speculative decoding | off · on |
+
+2 x 4 x 2 = **16 runs**, one review report per run, each seat with a
+compaction ceiling fitted to its context (75%: 98,304 and 147,456 —
+not the lab's standard 90K). All other orchestrator work stays
+paused for the test's duration. The operator (Muse) compares the
+sixteen reports across all three factors: coverage, accuracy against
+the store, depth — and whether the known defect is found, and how it
+is characterized, in each cell.
+
+Setup verifications owed before the runs: that opencode passes
+`chat_template_kwargs` (the effort dial) through to llama.cpp, and
+that MTP engages on this build for this architecture. Either failing
+is a result, and will be reported as one.

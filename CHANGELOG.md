@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-04 (restructure)
+
+- The Qwen4 paper gets its own folder under a proper name —
+  `qwen4-35b-a3b-on-pascal/` — and becomes a two-part study: Part I
+  is the fleet test (published earlier today); Part II is the
+  orchestrator review factorial (16 runs: KV/context x reasoning
+  effort x MTP), designed today, whose results land in the same
+  paper. It all goes together.
+
 ## 2026-12-04 (later)
 
 - Qwen4-35B-A3B on GTX 1080 Ti (Pascal) fleet test: **published** —
