@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-04 (later)
+
+- Qwen4-35B-A3B on GTX 1080 Ti (Pascal) fleet test: **published** —
+  paper.md plus the raw suite records in data/. Final results: the
+  98,304 anchor passes on all three nodes; f16 proven to 131,072
+  tokens; q8_0 proven to 196,608; 262,144 q8_0 does not fit. The
+  paper includes the full account of the v1 harness gate's false
+  negative and its correction.
+
 ## 2026-12-04
 
 - Repository created for the lab's research, so studies live in one
