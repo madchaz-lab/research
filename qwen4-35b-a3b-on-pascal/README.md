@@ -31,3 +31,7 @@ as ground truth) in a full factorial: KV/context (f16 @ 131,072 ·
 q8_0 @ 196,608) x reasoning effort (off · low · high · xhigh) x MTP
 (off · on) = **16 runs**, one report per run, compared across all
 three factors. Full design in paper.md, Part II.
+
+## Preliminary report (2026-12-04)
+
+[preliminary-report.md](preliminary-report.md) — the state of Part II (review factorial) and Part III (Strata) as of the evening of 2026-12-04: preliminary grades, the draft-mtp finding, the page-cache diet, and the first lab Strata serving measurements. Superseded by the final report in paper.md when the study completes.

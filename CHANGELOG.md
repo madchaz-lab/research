@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-04 (preliminary report)
+
+- Qwen4 study: **preliminary report published** for Parts II and III — factorial state (A complete; B at 3/4 plus a control run), preliminary grades (needle 0/5, fabricated citations in the largest report), the harness loop artifact and its mid-study fix, the draft-mtp finding (no MTP head in the Chungulus set; IQ3_XXS segfault and ~1.3 tok/s on llama.cpp), the page-cache diet measurements, and the first Strata serving results on Pascal (dual-GPU layer split: 62.2 tok/s decode, 345.7 tok/s prompt, 4.95 GiB RSS on the 16 GB node).
+
 ## 2026-12-04 (acknowledgement)
 
 - Qwen4 study: references and acknowledgements added to the paper -
